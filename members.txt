@@ -1,0 +1,3 @@
+S101|Aung Min|Computer Science|0800000001
+S102|Su Su|Business|0800000002
+S103|Nandar|Computer Science|0800000003

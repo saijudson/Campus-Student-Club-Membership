@@ -32,3 +32,8 @@ The lecturer provides the complete working application. Your group must **unders
 
 ## Important
 Do not add UML, a database, new classes, external libraries, or a GUI. Preserve the original features. The code includes beginner-friendly comments to help you study.
+
+## Student A
+- Chan Nyein Min
+- I modified the view_members() method in main.py to display the total number of club members.
+- This modified step helps user to understand how many members are currently registered in the student club.

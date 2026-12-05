@@ -93,6 +93,7 @@ class StudentClub:
         member.update_contact(new_contact)
         self.save_members()
         print("Contact updated and saved.")
+        print(f"New contact number: {member.contact}")
 
     def remove_member(self):
         member = self.find_member(self.ask_text("Student ID to remove: "))

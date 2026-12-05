@@ -109,12 +109,15 @@ class StudentClub:
     def filter_department(self):
         department = self.ask_text("Exact department name: ").lower()
         found = False
+        count = 0
         for member in self.members:
             if member.department.lower() == department:
                 member.display()
                 found = True
+                count += 1
         if not found:
             print("No members in this department.")
+        print(f"Total Department members: {count}")
 
     def start(self):
         while True:

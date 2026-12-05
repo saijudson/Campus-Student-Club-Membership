@@ -37,3 +37,8 @@ Do not add UML, a database, new classes, external libraries, or a GUI. Preserve 
 - Chan Nyein Min
 - I modified the view_members() method in main.py to display the total number of club members.
 - This modified step helps user to understand how many members are currently registered in the student club.
+
+## Student B
+- Pyae Htoo Aung
+- Updated at filter_department() method to display the total number of members in selected department.
+- This helps users to understand how many members are registered in each department.

@@ -72,6 +72,7 @@ class StudentClub:
             print("No registered members.")
         for member in self.members:
             member.display()
+        print(f"Total members: {len(self.members)}")
 
     def search_members(self):
         query = self.ask_text("Search by student ID or part of name: ").lower()

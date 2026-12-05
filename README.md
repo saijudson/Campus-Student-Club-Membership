@@ -42,3 +42,8 @@ Do not add UML, a database, new classes, external libraries, or a GUI. Preserve 
 - Pyae Htoo Aung
 - Updated at filter_department() method to display the total number of members in selected department.
 - This helps users to understand how many members are registered in each department.
+
+## Student C
+- Sa I Judson
+- I modified the change_contact() method in main.py to display the new contact number after updating a club member's contact information.
+- This modification make sure that the system updated the new contact number.
